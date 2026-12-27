@@ -1,0 +1,14 @@
+﻿============================================================
+DATASET VALIDATION REPORT
+============================================================
+Total images: 23
+  Positive (with cylinders): 17
+  Negative (background):     6
+Total bounding boxes: 37
+Split breakdown:
+  train: 18 images, 30 boxes
+  val: 5 images, 7 boxes
+
+Errors: 0
+Warnings: 0
+============================================================
